@@ -1,0 +1,141 @@
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 1rem;
+    margin: 0px;
+}
+
+table{
+    width:80%;
+    
+}
+
+h1{
+    text-align: left;
+    padding: 15px;
+    background-color: rgb(214, 211, 211);
+    margin: 0px;
+}
+
+p {
+    text-align: left;
+    margin:10px 10px;
+    color: red;
+    padding: 10px;
+}
+
+form {
+    margin: 20px;
+}
+
+.vehicle-id{
+    display: block;
+    margin: 10px 0px;
+    font-weight: bold;
+}
+.vehicle-type{
+    display: block;
+    margin: 10px 0px;
+    font-weight: bold;
+}
+.vehicle-name{
+    display: block;
+    margin: 10px 0px;
+    font-weight: bold;
+}
+.inspection-date{
+    display: block;
+    margin: 10px 0px;
+    font-weight: bold;
+}
+
+input[name="vehicle-id"], input[name="vehicle-name"]{
+    display: block;
+    height: 30px;
+    width: 100%;
+    margin-bottom: 20px;
+    border: 0.5px solid rgb(214, 211, 211);
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+#vehicle-type{
+    display: block;
+    height: 35px;
+    width: 100%;
+    border: 0.5px solid rgb(214, 211, 211);
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+#inspection-date{
+    display: block;
+    height: 30px;
+    width: 100%;
+    margin-bottom: 30px;
+    border: 0.5px solid rgb(214, 211, 211);
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+table th{
+    text-align: left;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background-color: rgb(214, 211, 211);
+    
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 15px;
+    
+}
+
+table textarea{
+    width: 95%;
+    border: 0.5px solid rgb(214, 211, 211);
+    line-height: 1.5rem;
+    margin: 5px 5px;
+    line-height: 1.5rem;
+}
+
+table tbody{
+    background-color: rgb(248, 247, 247);
+    padding: 10px;
+}
+
+#numbering{
+    text-align: center;
+}
+
+.certify{
+    margin: 15px 10px;
+    color: rgb(26, 105, 241);
+}
+
+button{
+    display: block;
+    height: 30px;
+    width: 100px;
+    background-color: rgb(26, 105, 241);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+input[type="checkbox"]{
+    margin-right: 10px;
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+}
+
+.vehicle-info{
+    width: 100%;
+}
+
+hr{
+    margin: 15px 0px;
+    border: 0.5px solid rgb(214, 211, 211);
+}

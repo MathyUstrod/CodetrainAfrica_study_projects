@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Compliance Form</title>
+    <link rel="stylesheet" href="/vehicles-style.css">
+</head>
+<body>
+    <h1>Weekly Vehicle Compliance Inspection Checklist</h1>
+    <p>Please inspect the vehicle thoroughly and ensure the underlisted components are in proper working condition.</p>
+    
+    <form action="/submit-form" method="post">
+        <section class="vehicle-info">
+            <label for="vehicle-id" class="vehicle-id">Vehicle ID:</label>
+            <input type="text" id="vehicle-id" name="vehicle-id" placeholder="Enter vehicle ID" required>
+
+            <label for="vehicle-type" class="vehicle-type">Vehicle Type:</label>
+            <select id="vehicle-type" name="vehicle-type" required>
+                <option value="" selected disabled>Select vehicle type</option>
+                <option value="Car">Car</option>
+                <option value="Truck">Truck</option>
+                <option value="Motorcycle">Motorcycle</option>
+                <option value="Bus">Bus</option>
+                <option value="Other">Other</option>
+            </select>
+            <label for="vehicle-name" class="vehicle-name">Vehicle Name:</label>
+            <input type="text" id="vehicle-name" name="vehicle-name" placeholder="Enter vehicle name" required>
+            <label for="inspection-date" class="inspection-date">Inspection Date:</label>
+            <input type="date" id="inspection-date" name="inspection-date" required>
+        </section>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th id="numbering">#</th>
+                    <th>Component</th>
+                    <th>Yes</th>
+                    <th>No</th>
+                    <th>N/A</th>
+                    <th>Remarks</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td id="numbering">1.</td>
+                    <td>Headlights</td>
+                    <td>
+                        <input type="radio" name="headlights" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="headlights" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="headlights" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="headlights_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">2.</td>
+                    <td>Taillights</td>
+                    <td>
+                        <input type="radio" name="taillights" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="taillights" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="taillights" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="taillights_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">3.</td>
+                    <td>Dash Camera</td>
+                    <td>
+                        <input type="radio" name="dash_camera" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="dash_camera" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="dash_camera" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="dash_camera_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">4.</td>
+                    <td>Signal Lights</td>
+                    <td>
+                        <input type="radio" name="signal_lights" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="signal_lights" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="signal_lights" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="signal_lights_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">5.</td>
+                    <td>Tyres</td>
+                    <td>
+                        <input type="radio" name="tyres" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="tyres" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="tyres" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="tyres_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">6.</td>
+                    <td>Windshield</td>
+                    <td>
+                        <input type="radio" name="windshield" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="windshield" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="windshield" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="windshield_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">7.</td>
+                    <td>Windshield Wipers</td>
+                    <td>
+                        <input type="radio" name="windshield_wipers" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="windshield_wipers" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="windshield_wipers" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="windshield_wipers_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">8.</td>
+                    <td>Foot Brakes</td>
+                    <td>
+                        <input type="radio" name="foot_brakes" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="foot_brakes" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="foot_brakes" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="foot_brakes_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">9.</td>
+                    <td>Emergency Flashers</td>
+                    <td>
+                        <input type="radio" name="emergency_flashers" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="emergency_flashers" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="emergency_flashers" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="emergency_flashers_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">10.</td>
+                    <td>Horn</td>
+                    <td>
+                        <input type="radio" name="horn" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="horn" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="horn" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="horn_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">11.</td>
+                    <td>Seat Belts</td>
+                    <td>
+                        <input type="radio" name="seat_belts" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="seat_belts" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="seat_belts" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="seat_belts_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">12.</td>
+                    <td>Engine / Engine Compartment</td>
+                    <td>
+                        <input type="radio" name="engine" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="engine" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="engine" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="engine_remarks"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td id="numbering">13.</td>
+                    <td>Battery</td>
+                    <td>
+                        <input type="radio" name="battery" value="yes" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="battery" value="no" required>
+                    </td>
+                    <td>
+                        <input type="radio" name="battery" value="na" required>
+                    </td>
+                    <td>
+                        <textarea name="battery_remarks"></textarea>
+                    </td>
+                </tr>
+            </tbody>
+            
+        </table>
+
+        <hr>
+
+        <section class="certify">
+            <input type="checkbox" name="certify" id="certify" required>
+            <label for="certify">I certify that the vehicle has been inspected and is in good working condition and can be safely operated.</label>
+        </section>
+        
+        
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
